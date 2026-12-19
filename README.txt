@@ -1,0 +1,5 @@
+Vokabelbox – Installation
+
+Die Dateien dieses Ordners zusammen auf einem HTTPS-Webhosting veröffentlichen (z.B. GitHub Pages). Die index.html im Browser Chrome auf Android über die HTTPS-Adresse öffnen. Im Chrome-Menü „Zum Startbildschirm hinzufügen“ oder „App installieren“ wählen. Nach dem ersten vollständigen Laden ist die App offline nutzbar. Lokales Öffnen der HTML-Datei allein ermöglicht keine PWA-Installation.
+
+Bedienung: Unter Hinzufügen Englisch und Deutsch eingeben. Im Lernen die Box wählen. Die Richtung und die Karte werden zufällig ausgewählt. Richtige Antworten kommen in „Kann ich schon“, falsche in „Üben“. Groß-/Kleinschreibung und äußere Leerzeichen werden ignoriert. Es wird jeweils genau die eingegebene Übersetzung erwartet. Unter Boxen lassen sich Karten verschieben, löschen, exportieren und importieren. Daten bleiben im jeweiligen Browser auf dem jeweiligen Gerät; keine automatische Synchronisierung. Browserdaten löschen kann die Karten löschen. Export regelmäßig sichern.
